@@ -104,6 +104,30 @@ h1 {
   color: var(--bg);
 }
 
+.scoreboard {
+  display: flex;
+  gap: 12px;
+}
+
+.score {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: var(--panel);
+  font-weight: 600;
+}
+
+.score-x {
+  color: var(--x);
+}
+
+.score-o {
+  color: var(--o);
+}
+
+.score-draw {
+  color: var(--muted);
+}
+
 @media (max-width: 480px) {
   h1 {
     font-size: 1.8rem;
@@ -117,5 +141,14 @@ h1 {
 
   .cell {
     font-size: 2.5rem;
+  }
+
+  .scoreboard {
+    gap: 6px;
+  }
+
+  .score {
+    padding: 6px 10px;
+    font-size: 0.9rem;
   }
 }

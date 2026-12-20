@@ -9,6 +9,11 @@
 <body>
   <main class="game">
     <h1>XO Game</h1>
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score score-x">X: <span id="score-x">0</span></div>
+      <div class="score score-draw">Draws: <span id="score-draw">0</span></div>
+      <div class="score score-o">O: <span id="score-o">0</span></div>
+    </section>
     <p id="status" class="status">Player X's turn</p>
     <div class="board" id="board">
       <button class="cell" data-index="0" aria-label="Cell 1"></button>

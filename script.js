@@ -28,6 +28,12 @@ function handleClick(event) {
     return;
   }
 
+  if (board.every((value) => value !== "")) {
+    gameOver = true;
+    statusText.textContent = "It's a draw!";
+    return;
+  }
+
   currentPlayer = currentPlayer === "X" ? "O" : "X";
   statusText.textContent = `Player ${currentPlayer}'s turn`;
 }

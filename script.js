@@ -4,6 +4,7 @@ const restartBtn = document.getElementById("restart");
 const scoreXText = document.getElementById("score-x");
 const scoreOText = document.getElementById("score-o");
 const scoreDrawText = document.getElementById("score-draw");
+const resetScoresBtn = document.getElementById("reset-scores");
 
 const WIN_LINES = [
   [0, 1, 2], [3, 4, 5], [6, 7, 8], // rows
@@ -73,5 +74,12 @@ function restartGame() {
   statusText.textContent = "Player X's turn";
 }
 
+function resetScores() {
+  scores = { X: 0, O: 0, draw: 0 };
+  updateScoreboard();
+  restartGame();
+}
+
 cells.forEach((cell) => cell.addEventListener("click", handleClick));
 restartBtn.addEventListener("click", restartGame);
+resetScoresBtn.addEventListener("click", resetScores);

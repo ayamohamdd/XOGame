@@ -1,5 +1,6 @@
 const cells = document.querySelectorAll(".cell");
 const statusText = document.getElementById("status");
+const restartBtn = document.getElementById("restart");
 
 let board = ["", "", "", "", "", "", "", "", ""];
 let currentPlayer = "X";
@@ -17,4 +18,15 @@ function handleClick(event) {
   statusText.textContent = `Player ${currentPlayer}'s turn`;
 }
 
+function restartGame() {
+  board = ["", "", "", "", "", "", "", "", ""];
+  currentPlayer = "X";
+  cells.forEach((cell) => {
+    cell.textContent = "";
+    cell.classList.remove("x", "o", "win");
+  });
+  statusText.textContent = "Player X's turn";
+}
+
 cells.forEach((cell) => cell.addEventListener("click", handleClick));
+restartBtn.addEventListener("click", restartGame);

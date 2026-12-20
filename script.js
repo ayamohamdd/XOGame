@@ -24,6 +24,7 @@ function handleClick(event) {
   const winLine = findWinLine();
   if (winLine) {
     gameOver = true;
+    winLine.forEach((i) => cells[i].classList.add("win"));
     statusText.textContent = `Player ${currentPlayer} wins!`;
     return;
   }

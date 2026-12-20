@@ -99,6 +99,11 @@ h1 {
   cursor: not-allowed;
 }
 
+.cell.win {
+  background: var(--accent);
+  color: var(--bg);
+}
+
 @media (max-width: 480px) {
   h1 {
     font-size: 1.8rem;

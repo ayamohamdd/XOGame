@@ -7,6 +7,7 @@ let currentPlayer = "X";
 function handleClick(event) {
   const cell = event.target;
   const index = Number(cell.dataset.index);
+  if (board[index] !== "") return; // cell already used
 
   board[index] = currentPlayer;
   cell.textContent = currentPlayer;

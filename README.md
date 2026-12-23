@@ -2,8 +2,7 @@
 
 A two-player Tic-Tac-Toe (XO) game built with HTML, CSS and JavaScript only.
 
-**Play it live:** [https://ayamohamdd.github.io/XOGame.git](https://ayamohamdd.github.io/xo_game/)
-
+**Play it live:** https://ayamohamdd.github.io/xo-game/
 ![XO Game screenshot](screenshot.png)
 
 ## Features
